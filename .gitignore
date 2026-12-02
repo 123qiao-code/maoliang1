@@ -1,0 +1,5 @@
+# 后端依赖与本地数据库
+server/node_modules/
+server/maoliang.db
+server/maoliang.db-wal
+server/maoliang.db-shm
